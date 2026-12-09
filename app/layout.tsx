@@ -3,8 +3,7 @@ import Link from "next/link";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Your Name | Personal Site",
-  description: "A personal site built with Next.js",
+  title: "Kiza | Personal Site",
 };
 
 export default function RootLayout({

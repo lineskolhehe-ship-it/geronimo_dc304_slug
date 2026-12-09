@@ -7,7 +7,7 @@ export type Project = {
 };
 
 export const projects: Project[] = [
-  { id: 1, name: "Project one", description: "One sentence about it." },
-  { id: 2, name: "Project two", description: "One sentence about it." },
-  { id: 3, name: "Project three", description: "One sentence about it." },
+  { id: 1, name: "The BATMAN", description: "Bruce Wayne is batman." },
+  { id: 2, name: "Ironman", description: "A geniuns man inside a thin armor." },
+  { id: 3, name: "Pirates of the Carribbean", description: "Jack Sparrow's journey." },
 ];

@@ -4,9 +4,9 @@ import Link from "next/link";
 export default function Home() {
   return (
     <main className="mx-auto max-w-2xl p-8">
-      <h1 className="mb-4 text-4xl font-bold">Hello, my name is Your Name</h1>
+      <h1 className="mb-4 text-4xl font-bold">Hello, my name is Liza Gil</h1>
       <p className="mb-6 text-lg text-gray-700">
-        Write two or three sentences introducing yourself.
+        I miss LizQuen. I hope they do a comeback.
       </p>
       <Link
         href="/projects"
